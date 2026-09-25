@@ -1,131 +1,67 @@
 <div align="center">
 
-<img src="assets/open-byte-wordmark.png" alt="Open Byte Inc." width="560">
+<img src="assets/open-byte-wordmark.png" alt="OpenByte Inc." width="380">
 
-### Building the financial infrastructure AI can safely use.
+# Open technology. Systems built to last.
 
-**We turn market intelligence into tested, governed, and executable strategies — for people, teams, and AI agents.**
+**OpenByte Inc. builds open-source infrastructure and intelligent software for real-world use.**
 
-[**Explore QuantDinger →**](https://github.com/OpenByteInc/QuantDinger) &nbsp;&nbsp; [Website](https://www.quantdinger.com) &nbsp;&nbsp; [Documentation](https://github.com/OpenByteInc/QuantDinger#readme) &nbsp;&nbsp; [Contact](mailto:support@quantdinger.com)
-
-<sub>OPEN SOURCE &nbsp;·&nbsp; AI-NATIVE &nbsp;·&nbsp; SELF-HOSTED &nbsp;·&nbsp; MULTI-MARKET</sub>
+[Website](https://www.quantdinger.com) &nbsp;·&nbsp; [QuantDinger](https://github.com/OpenByteInc/QuantDinger) &nbsp;·&nbsp; [Documentation](https://www.quantdinger.com/doc/index-en.html) &nbsp;·&nbsp; [Contact](mailto:support@quantdinger.com)
 
 </div>
 
 ---
 
-## Our mission
+## About OpenByte
 
-> Our mission is to build the systems and technologies that enable financial intelligence to transcend institutions and borders, understand how time, risk, and value shape markets, and extend to everyone the power to understand and shape our financial future.
+OpenByte Inc. is a technology company focused on open-source innovation and intelligent software. We build reliable, transparent, and self-hostable digital infrastructure, turning AI, data engineering, and automation into practical products for developers, teams, and businesses.
 
-## Lowering the cost of intelligent market participation
+We believe great software should remain open and extensible while giving users full control over their data, systems, and choices.
 
-Financial markets run on a continuous chain:
-
-```text
-Data  ->  Research  ->  Decision  ->  Risk  ->  Execution  ->  Feedback
-```
-
-For most developers and organizations, that chain is fragmented across data vendors, notebooks, backtesting tools, broker APIs, execution services, and internal infrastructure.
-
-**QuantDinger brings the chain into one open system.**
-
-It gives developers, quantitative researchers, and AI agents a shared foundation for researching markets, building strategies, validating evidence, controlling risk, and operating across crypto, equities, futures, and forex.
-
-## More than a trading tool
-
-QuantDinger is not a black-box trading bot, a strategy marketplace, or another charting application. It is an extensible financial infrastructure layer designed to support the full lifecycle of systematic trading.
-
-| Layer | Infrastructure |
-| --- | --- |
-| **Market connectivity** | Market data, fundamentals, news, exchange APIs, and broker integrations. |
-| **Research and intelligence** | Indicators, signals, experiments, AI analysis, and multi-agent workflows. |
-| **Strategy engineering** | Reproducible backtesting, validation, portfolio logic, and risk controls. |
-| **Execution** | Paper and live trading, order lifecycle management, reconciliation, and alerts. |
-| **Operations** | Positions, accounts, logs, metrics, strategy health, and human oversight. |
-| **Developer platform** | APIs, MCP-compatible tools, self-hosted deployment, and custom extensions. |
-
-## Built for agents. Governed by humans.
-
-The next generation of financial software will be operated by both people and AI agents. QuantDinger is designed to become the infrastructure those agents can safely use.
-
-- Agents can discover market context, generate research, and build strategy logic.
-- Reproducible experiments separate ideas from evidence.
-- Deterministic controls govern risk, permissions, and execution.
-- Paper-first workflows keep operators in control before capital is deployed.
-- Audit trails and observability make every critical action inspectable.
-
-```text
-Describe an idea
-      |
-      v
-Research and generate
-      |
-      v
-Backtest and validate
-      |
-      v
-Apply risk controls
-      |
-      v
-Execute, monitor, and improve
-```
-
-## Open infrastructure creates trust
-
-Financial systems should not require blind trust. Open source makes the infrastructure inspectable, deployable, and adaptable to different markets, brokers, models, and operating requirements.
-
-Our engineering principles are straightforward:
-
-- **Open by default** — inspect the system, extend it, and operate it on your own infrastructure.
-- **Reproducible by design** — keep research inputs, experiments, and results comparable.
-- **Safe at the boundary** — separate AI assistance from deterministic execution controls.
-- **Observable in production** — keep orders, positions, risk, logs, and system health visible.
-- **Composable at every layer** — bring your own data, models, brokers, strategies, and agents.
-
-## The QuantDinger ecosystem
+## What we build
 
 ### [QuantDinger](https://github.com/OpenByteInc/QuantDinger)
 
-The core financial operating system: market connectivity, research, strategy runtime, backtesting, AI workflows, risk controls, and execution infrastructure.
+Our flagship open-source AI quantitative trading platform. QuantDinger connects market research, strategy engineering, reproducible backtesting, risk controls, paper and live execution, and operational monitoring in one production-grade system.
 
-`Python` &nbsp; `Apache-2.0` &nbsp; `Self-hosted` &nbsp; `Multi-market`
+`Python` &nbsp; `Apache-2.0` &nbsp; `Self-hosted` &nbsp; `AI-native` &nbsp; `Multi-market`
 
 ### [QuantDinger Web](https://github.com/OpenByteInc/QuantDinger-Vue)
 
-The browser workspace for research, strategy development, portfolio operations, and system observability.
+The browser workspace for AI-assisted research, indicator and strategy development, portfolio backtesting, account connectivity, and live trading operations.
 
-`Vue` &nbsp; `Research workspace` &nbsp; `Trading operations`
+`Vue` &nbsp; `Research workspace` &nbsp; `Strategy engineering` &nbsp; `Trading operations`
 
-### [QuantDinger Mobile](https://github.com/OpenByteInc/QuantDinger-Mobile)
+### [QuantDinger Codex Plugin](https://github.com/OpenByteInc/QuantDinger_Codex_Plugin)
 
-The mobile and lightweight web client for markets, strategies, positions, execution status, and alerts.
+A Codex integration for building, backtesting, launching, and operating QuantDinger strategies through structured agent workflows.
 
-`Vue` &nbsp; `Mobile` &nbsp; `Lightweight web`
+`Codex` &nbsp; `Agent workflows` &nbsp; `Strategy operations`
 
----
+## How we build
 
-## Start building
+| Open by default | Built for production | Control stays with users |
+| --- | --- | --- |
+| Inspect, extend, and improve the systems you depend on. | Design for reliability, observability, and long-term operation. | Keep infrastructure, data, permissions, and deployment choices in users' hands. |
 
-```bash
-git clone https://github.com/OpenByteInc/QuantDinger.git
-cd QuantDinger
-```
+Our work brings together software engineering, AI, data systems, quantitative research, and automation. We favor clear interfaces, reproducible results, human oversight, and infrastructure that can be deployed on your own terms.
 
-Continue with the [QuantDinger installation guide](https://github.com/OpenByteInc/QuantDinger#readme), inspect the architecture, and adapt the platform to your own research and execution environment.
+## Open source at OpenByte
 
-## Build the financial infrastructure AI can safely use
+Open source is how we make complex systems inspectable and useful beyond a single organization. We publish the foundations, tools, integrations, and documentation that help teams understand the software they operate and adapt it to their own requirements.
 
-We welcome contributions across market and broker integrations, strategy tooling, agent interfaces, infrastructure, security, testing, documentation, and developer experience.
+Contributions are welcome across engineering, product design, documentation, integrations, testing, security, quantitative research, and developer experience.
 
-[Explore the platform](https://github.com/OpenByteInc/QuantDinger) &nbsp;|&nbsp; [Report an issue](https://github.com/OpenByteInc/QuantDinger/issues) &nbsp;|&nbsp; [Contact support](mailto:support@quantdinger.com)
+## Join us
+
+Have a strong idea and the drive to ship it? Join OpenByte Inc. We welcome builders across engineering, product, design, quantitative research, and open-source communities.
+
+Send your introduction or résumé to **[support@quantdinger.com](mailto:support@quantdinger.com)**.
 
 ---
 
 <div align="center">
 
-**Open source. Agent native. Built for global financial markets.**
-
-<sub>QuantDinger provides software infrastructure, not financial advice. Trading involves risk.</sub>
+**Open by default · Built for production · Control stays with users**
 
 </div>

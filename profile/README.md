@@ -6,7 +6,7 @@
 
 **OpenByte Inc. builds open-source infrastructure and intelligent software for real-world use.**
 
-[Website](https://www.quantdinger.com) &nbsp;·&nbsp; [QuantDinger](https://github.com/OpenByteInc/QuantDinger) &nbsp;·&nbsp; [Documentation](https://www.quantdinger.com/doc/index-en.html) &nbsp;·&nbsp; [Contact](mailto:support@quantdinger.com)
+[Website](https://www.quantdinger.com) &nbsp;·&nbsp; [QuantDinger](https://github.com/OpenByteInc/QuantDinger) &nbsp;·&nbsp; [Dinger Charts](https://github.com/OpenByteInc/dinger-charts) &nbsp;·&nbsp; [Documentation](https://www.quantdinger.com/doc/index-en.html) &nbsp;·&nbsp; [Contact](mailto:support@quantdinger.com)
 
 </div>
 
@@ -25,6 +25,18 @@ We believe great software should remain open and extensible while giving users f
 Our flagship open-source AI quantitative trading platform. QuantDinger connects market research, strategy engineering, reproducible backtesting, risk controls, paper and live execution, and operational monitoring in one production-grade system.
 
 `Python` &nbsp; `Apache-2.0` &nbsp; `Self-hosted` &nbsp; `AI-native` &nbsp; `Multi-market`
+
+### [Dinger Charts](https://github.com/OpenByteInc/dinger-charts)
+
+An independent, MIT-licensed JavaScript charting library for exploring **time, price and volume together**. Switch between **3D terrain, price cells and a contour heatmap**, synchronize with candlestick charts, and bring your own data and theme. Use it in your own application without a QuantDinger account or backend.
+
+[![Dinger Charts: 3D terrain showing a price-volume distribution](https://raw.githubusercontent.com/OpenByteInc/dinger-charts/v0.1.0/docs/images/terrain.png)](https://github.com/OpenByteInc/dinger-charts#more-views)
+
+*Demo with synthetic OHLCV. Volume at each price level is estimated from candle data, not measured order flow.*
+
+`JavaScript` &nbsp; `TypeScript declarations` &nbsp; `MIT` &nbsp; `Framework independent`
+
+[Source & integration guide](https://github.com/OpenByteInc/dinger-charts#readme) · [Installable GitHub package · v0.1.0](https://github.com/OpenByteInc/dinger-charts/releases/tag/v0.1.0) · [Experience it in QuantDinger](https://www.quantdinger.com/#dinger-charts)
 
 ### [QuantDinger Web](https://github.com/OpenByteInc/QuantDinger-Vue)
 
